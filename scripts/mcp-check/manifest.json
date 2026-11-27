@@ -1,0 +1,32 @@
+{
+  "manifest_version": "0.3",
+  "name": "moderntex-check",
+  "display_name": "ModernTex Check",
+  "version": "__VERSION__",
+  "description": "Read-only LaTeX checks: explain build errors, find undefined references and citations, check manuscripts and BibTeX files.",
+  "long_description": "Four read-only tools for LaTeX projects on a Mac. explain_error turns a build log into the file, line and fix steps for each error. check_references finds \\ref and \\cite keys with no definition. check_manuscript runs rule-based checks on structure, numbers and package names. check_bib reports duplicate and incomplete BibTeX entries. It never writes a file, never compiles and needs no TeX installation. The checks are the ones ModernTex, a LaTeX editor for macOS, runs as you write.",
+  "author": {
+    "name": "Purplelink LLC",
+    "url": "https://purplelink.llc/moderntex/?utm_source=mcpb&utm_medium=social&utm_campaign=hub-moderntex-check&utm_content=moderntex-check-mcpb-261127"
+  },
+  "homepage": "https://purplelink.llc/moderntex/mcp/?utm_source=mcpb-home&utm_medium=social&utm_campaign=hub-moderntex-check&utm_content=moderntex-check-mcpb-home-261127",
+  "license": "MIT",
+  "keywords": ["latex", "tex", "bibtex", "academic", "writing"],
+  "server": {
+    "type": "binary",
+    "entry_point": "server/moderntex-check",
+    "mcp_config": {
+      "command": "${__dirname}/server/moderntex-check",
+      "args": []
+    }
+  },
+  "tools": [
+    { "name": "explain_error", "description": "Explain LaTeX build errors and warnings with file, line and fix steps." },
+    { "name": "check_references", "description": "Find \\ref and \\cite keys with no matching label or bibliography entry." },
+    { "name": "check_manuscript", "description": "Rule-based checks on a LaTeX manuscript's structure, numbers and packages." },
+    { "name": "check_bib", "description": "Report duplicate, incomplete and untidy BibTeX entries without changing the file." }
+  ],
+  "compatibility": {
+    "platforms": ["darwin"]
+  }
+}
