@@ -47,7 +47,8 @@ codesign --verify --strict --verbose=2 "$BIN"
 "$BIN" --version </dev/null
 
 ZIP="$WORK/moderntex-check-$VERSION.zip"
-ditto -c -k --keepParent "$BIN" "$ZIP"
+# Zip from inside WORK so the archive holds just "moderntex-check", not the temp folder name.
+(cd "$WORK" && ditto -c -k moderntex-check "$ZIP")
 
 if [ "$NOTARIZE" = 1 ]; then
     echo "==> notarytool submit"
