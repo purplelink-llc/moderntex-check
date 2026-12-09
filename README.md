@@ -39,6 +39,12 @@ Claude Desktop, or any client that reads an `mcpServers` block:
 
 Paths you pass to the tools must be absolute. Files over 10 MB are refused, and an `\input` that points outside the root file's folder is not followed.
 
+## Glama listing
+
+ModernTex Check is listed on Glama: [glama.ai/mcp/servers/purplelink-llc/moderntex-check](https://glama.ai/mcp/servers/purplelink-llc/moderntex-check).
+
+[![ModernTex Check MCP server](https://glama.ai/mcp/servers/purplelink-llc/moderntex-check/badges/score.svg)](https://glama.ai/mcp/servers/purplelink-llc/moderntex-check)
+
 ## Build from source
 
 ```bash
