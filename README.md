@@ -17,6 +17,8 @@ Every check is deterministic. No model runs inside the server, so the same file 
 
 The binary is universal (Apple silicon and Intel), signed and notarized. It needs macOS 14 or later.
 
+Download `moderntex-check-1.0.0.zip` from the [latest release](../../releases/latest), unzip it, and move `moderntex-check` somewhere permanent (for example `~/bin`). For Claude Desktop you can instead open `moderntex-check-1.0.0.mcpb` from the same release, which installs it as a Claude Desktop extension.
+
 Run it once in Terminal (`/path/to/moderntex-check --version`) and choose Open if macOS asks. macOS asks the first time a downloaded program runs, and an MCP client cannot answer that prompt.
 
 Claude Code:
@@ -48,6 +50,8 @@ swift build -c release --product moderntex-check
 ## Where the checks come from
 
 These are the same checks that [ModernTex](https://purplelink.llc/moderntex/?utm_source=readme&utm_medium=social&utm_campaign=hub-moderntex-check&utm_content=moderntex-check-readme-261127), a LaTeX editor for macOS, runs as you write. The server shares its code with the editor, so a fix to one is a fix to both.
+
+Related: [ModernTex](https://purplelink.llc/moderntex/?utm_source=github&utm_medium=referral&utm_campaign=hub-moderntex-check-readme&utm_content=moderntex-check-readme-github-261209), the LaTeX editor these checks come from. Free 7-day trial, then $19.99 once.
 
 ## License
 
