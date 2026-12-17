@@ -1,5 +1,7 @@
 # ModernTex Check
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-purplelink-llc-moderntex-check-32507a49/badge.svg)](https://www.tensorblock.co/mcp/servers/github-purplelink-llc-moderntex-check-32507a49)
+
 ModernTex Check is a small MCP server for macOS that checks LaTeX projects. It reads files and reports what it finds. It never writes a file, never compiles, and does not need a TeX installation.
 
 It gives an AI assistant (Claude Code, Claude Desktop or any other MCP client) four tools:
